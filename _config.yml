@@ -1,1 +1,14 @@
 theme: jekyll-theme-leap-day
+baseurl: /lorem-markdown-pages
+exclude:
+  - README.md
+  - Dockerfile
+  - compose.yaml
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - assets/js/main.ts
+  - test
